@@ -9,7 +9,7 @@ Reads a UTF-8 text file of CSV lines and writes the field count of each line: co
 ## Run it
 
 ```sh
-python3 main.py  # reads /input/<id>.in, writes /output/<id>.out
+node main.ts  # reads /input/<id>.in, writes /output/<id>.out
 ```
 
 ---
